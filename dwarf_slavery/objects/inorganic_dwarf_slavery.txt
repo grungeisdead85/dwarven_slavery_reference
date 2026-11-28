@@ -1,0 +1,22 @@
+inorganic_dwarf_slavery
+
+[OBJECT:INORGANIC]
+
+Dwarven Slavery mod.
+
+This material never appears in the world: it has no layer, vein or environment
+tokens and nothing is ever made of it. It only exists to carry syndromes. The
+mod never gives anyone these syndromes either; it uses their NAMES as thought
+text. Dwarf Fortress shows a syndrome thought as "<emotion> due to <name>",
+for example "She felt indignant due to the slavery practiced here."
+
+[INORGANIC:DWARF_SLAVERY_THOUGHTS]
+[USE_MATERIAL_TEMPLATE:STONE_TEMPLATE]
+[STATE_NAME_ADJ:ALL_SOLID:slaver's chalk]
+[DISPLAY_COLOR:7:0:0][TILE:'?']
+[SYNDROME]
+	[SYN_NAME:enslavement]
+[SYNDROME]
+	[SYN_NAME:the slavery practiced here]
+[SYNDROME]
+	[SYN_NAME:emancipation]
